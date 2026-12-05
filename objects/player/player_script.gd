@@ -70,7 +70,7 @@ func animate_movement() -> void:
 			sprite.flip_h = true
 	
 	# Then
-	sprite.play(ANIMATIONS[PlayerState.WALK if SPEED_RUN else PlayerState.WALK][sprite_facing])
+	sprite.play(ANIMATIONS[PlayerState.RUN if SPEED_RUN else PlayerState.WALK][sprite_facing])
 
 func _physics_process(delta: float) -> void:
 	get_inputs(delta)
