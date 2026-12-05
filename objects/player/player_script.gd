@@ -1,10 +1,11 @@
+class_name Player_Controls
 extends CharacterBody2D
 
 const SPEED_WALK = 4000
 const SPEED_RUN  = SPEED_WALK * 2
 
 @onready var sprite = $AnimatedSprite2D
-#@export  var inventory: Inventory
+@export var ui: PlayerUI
 
 enum PlayerState {
 	IDLE,
@@ -37,16 +38,21 @@ var current_state: PlayerState  = PlayerState.IDLE
 var sprite_facing: SpriteFacing = SpriteFacing.DOWN
 var is_sprinting:  bool			= false
 
+func _ready() -> void:
+	if not ui: OS.alert("No UI has been set for the Player in Scene: " + get_tree().current_scene.name, "Scene Error")
+
 func get_inputs(delta: float) -> void:
+	if Input.is_action_just_pressed("toggle_inventory"): ui.inventory.toggle()
+	
 	var input_direction = Input.get_vector(
-		"Move_Left", "Move_Right",
-		"Move_Up",   "Move_Down",
+		"move_left", "move_right",
+		"move_up",   "move_down",
 	)
 	
 	if velocity.is_zero_approx(): # not moving
 		current_state = PlayerState.IDLE
 	
-	is_sprinting = Input.is_action_pressed("Sprint")
+	is_sprinting = Input.is_action_pressed("sprint")
 	velocity = input_direction * (SPEED_RUN if is_sprinting else SPEED_WALK) * delta
 
 func animate_movement() -> void:
@@ -80,5 +86,4 @@ func _physics_process(delta: float) -> void:
 
 #Inventory Handling
 func collect(item):
-	pass
-	#inventory.insert(item)
+	ui.inventory.insert(item)

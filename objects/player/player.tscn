@@ -4,8 +4,8 @@
 [ext_resource type="Texture2D" uid="uid://ct0ugdwhbo0q" path="res://objects/player/Character Basic Template Unoutlined.png" id="2_g7ett"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_g7ett"]
-radius = 3.0
-height = 16.0
+radius = 7.0
+height = 18.0
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_g7ett"]
 atlas = ExtResource("2_g7ett")
@@ -264,6 +264,7 @@ rotation = 1.5707964
 shape = SubResource("CapsuleShape2D_g7ett")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=965024445]
-position = Vector2(0, -24)
+position = Vector2(0, -22)
 sprite_frames = SubResource("SpriteFrames_blm7h")
-animation = &"run_up"
+animation = &"idle_down"
+autoplay = "idle_down"

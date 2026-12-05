@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://c4ebfkwp8va5r"]
+
+[ext_resource type="Texture2D" uid="uid://13x1gb11hyem" path="res://common/ui/Gui Parts.png" id="1_ax17c"]
+[ext_resource type="Script" uid="uid://w6awlgri7mh8" path="res://common/ui/inventory_slot.gd" id="1_g8ggy"]
+
+[node name="InventorySlot" type="Panel" unique_id=793174955]
+self_modulate = Color(1, 1, 1, 0)
+custom_minimum_size = Vector2(28, 28)
+offset_right = 26.0
+offset_bottom = 26.0
+size_flags_horizontal = 6
+size_flags_vertical = 6
+script = ExtResource("1_g8ggy")
+
+[node name="SlotTexture" type="Sprite2D" parent="." unique_id=1908955697]
+position = Vector2(-2, -2)
+texture = ExtResource("1_ax17c")
+centered = false
+region_enabled = true
+region_rect = Rect2(96, 0, 32, 32)
+
+[node name="ItemDisplay" type="Sprite2D" parent="." unique_id=1057379858]
+
+[node name="CountLabel" type="Label" parent="." unique_id=385638273]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = -3.0
+offset_bottom = -1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 8
+text = "999"
+horizontal_alignment = 2
+vertical_alignment = 2
