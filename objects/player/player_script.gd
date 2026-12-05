@@ -35,6 +35,7 @@ const ANIMATIONS = [
 ]
 var current_state: PlayerState  = PlayerState.IDLE
 var sprite_facing: SpriteFacing = SpriteFacing.DOWN
+var is_sprinting:  bool			= false
 
 func get_inputs(delta: float) -> void:
 	var input_direction = Input.get_vector(
@@ -45,8 +46,8 @@ func get_inputs(delta: float) -> void:
 	if velocity.is_zero_approx(): # not moving
 		current_state = PlayerState.IDLE
 	
-	var isSprint = Input.is_action_pressed("Sprint")
-	velocity = input_direction * (SPEED_RUN if isSprint else SPEED_WALK) * delta
+	is_sprinting = Input.is_action_pressed("Sprint")
+	velocity = input_direction * (SPEED_RUN if is_sprinting else SPEED_WALK) * delta
 
 func animate_movement() -> void:
 	if velocity.is_zero_approx(): # not moving
@@ -70,7 +71,7 @@ func animate_movement() -> void:
 			sprite.flip_h = true
 	
 	# Then
-	sprite.play(ANIMATIONS[PlayerState.WALK if SPEED_RUN else PlayerState.WALK][sprite_facing])
+	sprite.play(ANIMATIONS[PlayerState.RUN if is_sprinting else PlayerState.WALK][sprite_facing])
 
 func _physics_process(delta: float) -> void:
 	get_inputs(delta)
