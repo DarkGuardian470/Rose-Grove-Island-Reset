@@ -2,16 +2,25 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ct0ugdwhbo0q"
-path="res://.godot/imported/Character Basic Template Unoutlined.png-1907107a82781fae630acbfd68144e0a.ctex"
+uid="uid://13x1gb11hyem"
+<<<<<<<< HEAD:common/ui/Gui Parts.png.import
+path="res://.godot/imported/Gui Parts.png-ac99a4966c9038be22694e5ff6758d1b.ctex"
+========
+path="res://.godot/imported/Gui Parts.png-ce0b8e746409fbf89d80c486600b2d9d.ctex"
+>>>>>>>> Animations:objects/interface/Gui Parts.png.import
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://objects/player/Character Basic Template Unoutlined.png"
-dest_files=["res://.godot/imported/Character Basic Template Unoutlined.png-1907107a82781fae630acbfd68144e0a.ctex"]
+<<<<<<<< HEAD:common/ui/Gui Parts.png.import
+source_file="res://common/ui/Gui Parts.png"
+dest_files=["res://.godot/imported/Gui Parts.png-ac99a4966c9038be22694e5ff6758d1b.ctex"]
+========
+source_file="res://objects/interface/Gui Parts.png"
+dest_files=["res://.godot/imported/Gui Parts.png-ce0b8e746409fbf89d80c486600b2d9d.ctex"]
+>>>>>>>> Animations:objects/interface/Gui Parts.png.import
 
 [params]
 
