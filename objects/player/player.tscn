@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://c83cdhl3nfi2o"]
 
 [ext_resource type="Script" uid="uid://b1lrkmd2hck0c" path="res://objects/player/player_script.gd" id="1_cqmt1"]
-[ext_resource type="Texture2D" uid="uid://ct0ugdwhbo0q" path="res://objects/player/Character Basic Template Unoutlined.png" id="2_g7ett"]
+[ext_resource type="Texture2D" path="res://objects/player/Character Basic Template Unoutlined.png" id="2_g7ett"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_g7ett"]
 radius = 3.0
@@ -263,7 +263,11 @@ script = ExtResource("1_cqmt1")
 rotation = 1.5707964
 shape = SubResource("CapsuleShape2D_g7ett")
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=965024445]
+[node name="BaseSprite" type="AnimatedSprite2D" parent="." unique_id=965024445]
 position = Vector2(0, -24)
+sprite_frames = SubResource("SpriteFrames_blm7h")
+animation = &"run_up"
+
+[node name="ArmsSprite" type="AnimatedSprite2D" parent="BaseSprite" unique_id=1876922659]
 sprite_frames = SubResource("SpriteFrames_blm7h")
 animation = &"run_up"

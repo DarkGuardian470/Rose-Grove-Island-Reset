@@ -3,7 +3,10 @@ extends CharacterBody2D
 const SPEED_WALK = 4000
 const SPEED_RUN  = SPEED_WALK * 2
 
-@onready var sprite = $AnimatedSprite2D
+@onready var sprites = {
+	"base" : $BaseSprite,
+	"arms" : $BaseSprite/ArmsSprite,
+}
 #@export  var inventory: Inventory
 
 enum PlayerState {
@@ -51,7 +54,8 @@ func get_inputs(delta: float) -> void:
 
 func animate_movement() -> void:
 	if velocity.is_zero_approx(): # not moving
-		sprite.play(ANIMATIONS[PlayerState.IDLE][sprite_facing])
+		for sprite in sprites.values():
+			sprite.play(ANIMATIONS[PlayerState.IDLE][sprite_facing])
 		return
 		
 	# Else
@@ -64,14 +68,22 @@ func animate_movement() -> void:
 
 		"NE", "E", "SE":
 			sprite_facing = SpriteFacing.RIGHT
-			sprite.flip_h = false
+			if sprites["base"].flip_h:
+				sprite_flip_h(false)
 			
 		"NW", "W", "SW":
 			sprite_facing = SpriteFacing.RIGHT
-			sprite.flip_h = true
-	
+			if !sprites["base"].flip_h:
+				sprite_flip_h(true)
+			
 	# Then
-	sprite.play(ANIMATIONS[PlayerState.RUN if is_sprinting else PlayerState.WALK][sprite_facing])
+	for sprite in sprites.values():
+		sprite.play(ANIMATIONS[PlayerState.RUN if is_sprinting else PlayerState.WALK][sprite_facing])
+
+func sprite_flip_h(set_flip : bool):
+	for sprite in sprites.values():
+		sprite.flip_h = set_flip
+		
 
 func _physics_process(delta: float) -> void:
 	get_inputs(delta)

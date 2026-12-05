@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://5xjha4f72oeu"
-path="res://.godot/imported/Character_Basic_Template_Outlined.png-dbb0f16ff1dc8f360015ca742ece88e9.ctex"
+uid="uid://ct0ugdwhbo0q"
+path="res://.godot/imported/Character Base Template.png-e3d61e8f24b33d2d0efa115532ffee25.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://objects/player/Character_Basic_Template_Outlined.png"
-dest_files=["res://.godot/imported/Character_Basic_Template_Outlined.png-dbb0f16ff1dc8f360015ca742ece88e9.ctex"]
+source_file="res://objects/player/Character Base Template.png"
+dest_files=["res://.godot/imported/Character Base Template.png-e3d61e8f24b33d2d0efa115532ffee25.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ct0ugdwhbo0q"
-path="res://.godot/imported/Character Basic Template Unoutlined.png-1907107a82781fae630acbfd68144e0a.ctex"
+uid="uid://yey7xujmrkfi"
+path="res://.godot/imported/Character Arms Template.png-b15c0db61a629c156d844622cc722a90.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://objects/player/Character Basic Template Unoutlined.png"
-dest_files=["res://.godot/imported/Character Basic Template Unoutlined.png-1907107a82781fae630acbfd68144e0a.ctex"]
+source_file="res://objects/player/Character Arms Template.png"
+dest_files=["res://.godot/imported/Character Arms Template.png-b15c0db61a629c156d844622cc722a90.ctex"]
 
 [params]
 
