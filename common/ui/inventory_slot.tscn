@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://c4ebfkwp8va5r"]
 
-[ext_resource type="Texture2D" uid="uid://13x1gb11hyem" path="res://common/ui/Gui Parts.png" id="1_ax17c"]
 [ext_resource type="Script" uid="uid://w6awlgri7mh8" path="res://common/ui/inventory_slot.gd" id="1_g8ggy"]
+[ext_resource type="Texture2D" uid="uid://c3g4smpruntud" path="res://objects/interface/Gui Parts.png" id="2_g8ggy"]
 
 [node name="InventorySlot" type="Panel" unique_id=793174955]
 self_modulate = Color(1, 1, 1, 0)
@@ -14,7 +14,7 @@ script = ExtResource("1_g8ggy")
 
 [node name="SlotTexture" type="Sprite2D" parent="." unique_id=1908955697]
 position = Vector2(-2, -2)
-texture = ExtResource("1_ax17c")
+texture = ExtResource("2_g8ggy")
 centered = false
 region_enabled = true
 region_rect = Rect2(96, 0, 32, 32)
